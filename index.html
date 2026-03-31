@@ -5,49 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ismail Benyamon | Creative Designer</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-    <section id="work" style="animation-delay: 0.5s;">
-        <h2>Selected Case Studies</h2>
+    <style>
+        :root { --bg: #000000; --text: #ffffff; --gray: #888888; --border: #222222; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; overflow-x: hidden; }
+        .container { max-width: 1100px; margin: auto; padding: 0 40px; }
         
-        <div class="project-item">
-            <div class="project-info">
-                <div class="project-title">Premium Product Design</div>
-                <div class="project-desc">Crafted high-end visual identities and professional designs for diverse product lines, ensuring a luxury market presence.</div>
-            </div>
-            <div class="project-image-container">
-                <img src="prod1.jpg" alt="Product Design" class="project-image">
-            </div>
-        </div>
+        /* Entrance Animation */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        section { animation: fadeInUp 1s ease forwards; opacity: 0; padding: 100px 0; border-bottom: 1px solid var(--border); }
 
-        <div class="project-item">
-            <div class="project-info">
-                <div class="project-title">3D Interior Visualization</div>
-                <div class="project-desc">Developed photorealistic 3D environments and spatial layouts for retail locations, focusing on lighting and textures.</div>
-            </div>
-            <div class="project-image-container">
-                <img src="interior1.jpg" alt="3D Visualization" class="project-image">
-            </div>
-        </div>
+        header { padding: 40px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+        .logo { font-weight: 900; font-size: 1.2rem; letter-spacing: -1px; text-transform: uppercase; }
+        .status { color: var(--gray); font-size: 0.75rem; letter-spacing: 1px; }
+        
+        h1 { font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 900; letter-spacing: -3px; line-height: 0.9; margin-bottom: 30px; text-transform: uppercase; }
+        .bio-text { font-size: 1.4rem; color: var(--gray); max-width: 700px; margin-bottom: 20px; }
+        
+        h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 3px; color: var(--gray); margin-bottom: 50px; }
+        
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+        .skill-tag { border: 1px solid #333; padding: 10px 24px; border-radius: 100px; font-size: 0.85rem; transition: 0.4s; text-transform: uppercase; font-weight: 700; }
+        .skill-tag:hover { background: #fff; color: #000; border-color: #fff; }
 
-        <div class="project-item">
-            <div class="project-info">
-                <div class="project-title">High-Impact Catalogues</div>
-                <div class="project-desc">Designed professional digital and print catalogues that effectively showcase brand value and product specifications.</div>
-            </div>
-            <div class="project-image-container">
-                <img src="catalogue.jpg" alt="Catalogue Design" class="project-image">
-            </div>
-        </div>
+        /* Project Styles */
+        .project-item { padding: 80px 0; border-bottom: 1px solid var(--border); transition: 0.4s; }
+        .project-info { margin-bottom: 30px; max-width: 850px; }
+        .project-title { font-size: 2.2rem; font-weight: 900; margin-bottom: 12px; text-transform: uppercase; letter-spacing: -1px; }
+        .project-desc { color: var(--gray); font-size: 1.1rem; margin-bottom: 20px; line-height: 1.5; }
+        
+        .project-image-container { width: 100%; border-radius: 4px; overflow: hidden; border: 1px solid var(--border); background: #0a0a0a; margin-top: 30px; }
+        .project-image { width: 100%; height: auto; display: block; filter: grayscale(10%); transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .project-item:hover .project-image { filter: grayscale(0%); transform: scale(1.03); }
 
-        <div class="project-item">
-            <div class="project-info">
-                <div class="project-title">AI-Enhanced Workflow</div>
-                <div class="project-desc">Integrated advanced AI prompt engineering to deliver unique, high-quality assets and market-ready visual experiences.</div>
-            </div>
-            <div class="project-image-container">
-                <img src="ai_work.jpg" alt="AI Enhanced Design" class="project-image">
-            </div>
-        </div>
-    </section> <
+        .contact-box { padding: 120px 0; text-align: center; }
+        .contact-link { font-size: clamp(1.5rem, 5vw, 3.5rem); color: #fff; text-decoration: none; font-weight: 900; display: block; margin: 15px 0; transition: 0.3s; letter-spacing: -2px; }
+        .contact-link:hover { color: var(--gray); transform: scale(0.98); }
+        
+        footer { padding: 60px 0; text-align: center; color: #222; font-size: 0.7rem; letter-spacing: 3px; font-weight: 700; }
+
+        @media (max-width: 768px) { 
+            h1 { font-size: 3.5rem; }
+            .container { padding: 0 20px; }
+            .project-title { font-size: 1.6rem; }
+        }
+    </style>
 </head>
 <body>
 
@@ -60,13 +62,13 @@
     <section id="hero" style="animation-delay: 0.1s;">
         <h1>Creative Designer<br>& 3D Artist.</h1>
         <p class="bio-text">
-            High-End Branding & AI-Powered Visuals. Transforming ideas into premium logos and 3D product designs that drive real results.
+            High-End Branding & AI-Powered Visuals. Transforming your ideas into premium logos and 3D product designs that drive real results.
         </p>
         <p style="color: #444; font-weight: 600;">Consistent quality. Professional partnership. Long-term success.</p>
     </section>
 
     <section id="skills" style="animation-delay: 0.3s;">
-        <h2>Core Expertise</h2>
+        <h2>Expertise</h2>
         <div class="skills-grid">
             <div class="skill-tag">3D Product Visualization</div>
             <div class="skill-tag">Strategic Brand Identity</div>
@@ -83,36 +85,46 @@
         <div class="project-item">
             <div class="project-info">
                 <div class="project-title">Premium Product Design</div>
-                <div class="project-desc">High-end visual identities and professional designs for diverse product lines.</div>
+                <div class="project-desc">Crafted high-end visual identities and professional designs for diverse product lines, transforming concepts into market-ready visual experiences.</div>
             </div>
             <div class="project-image-container">
-                <img src="your-product-image.jpg" alt="Product Design" class="project-image">
+                <img src="product1.jpg" alt="Premium Product Design" class="project-image">
             </div>
         </div>
 
         <div class="project-item">
             <div class="project-info">
                 <div class="project-title">3D Interior Visualization</div>
-                <div class="project-desc">Photorealistic 3D environments and spatial layouts for high-end retail locations.</div>
+                <div class="project-desc">Developed photorealistic 3D environments and spatial layouts for high-end retail locations, focusing on realistic lighting and textures.</div>
             </div>
             <div class="project-image-container">
-                <img src="your-3d-image.jpg" alt="3D Visualization" class="project-image">
+                <img src="interior1.jpg" alt="3D Interior Visualization" class="project-image">
+            </div>
+        </div>
+
+        <div class="project-item">
+            <div class="project-info">
+                <div class="project-title">High-Impact Catalogues</div>
+                <div class="project-desc">Designed professional digital and print catalogues that effectively showcase brand value and product specifications.</div>
+            </div>
+            <div class="project-image-container">
+                <img src="catalogue1.jpg" alt="High-Impact Catalogues" class="project-image">
             </div>
         </div>
 
         <div class="project-item">
             <div class="project-info">
                 <div class="project-title">AI-Enhanced Workflow</div>
-                <div class="project-desc">Advanced AI prompt engineering used to deliver unique, high-quality assets.</div>
+                <div class="project-desc">Integrated advanced AI prompt engineering to deliver unique, high-quality assets and streamline creative business processes.</div>
             </div>
             <div class="project-image-container">
-                <img src="your-ai-image.jpg" alt="AI Design" class="project-image">
+                <img src="ai_workflow.jpg" alt="AI Enhanced Design" class="project-image">
             </div>
         </div>
     </section>
 
     <section id="contact" class="contact-box" style="animation-delay: 0.7s; border-bottom: none;">
-        <h2>Let's build the future together</h2>
+        <h2>Let's build together</h2>
         <a href="mailto:ismabenyamon@gmail.com" class="contact-link">ismabenyamon@gmail.com</a>
         <a href="https://wa.me/212771572017" target="_blank" class="contact-link">+212 771 572 017</a>
     </section>
