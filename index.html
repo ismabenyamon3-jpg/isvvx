@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMAEL | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #000000; --text: #ffffff; --gray: #888888; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; overflow-x: hidden; }
+        .container { max-width: 1000px; margin: auto; padding: 0 40px; }
+        
+        /* Smooth Entrance Animation */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        section { animation: fadeInUp 1s ease forwards; opacity: 0; padding: 100px 0; }
+
+        header { padding: 40px 0; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 900; font-size: 1.5rem; letter-spacing: -1px; }
+        
+        h1 { font-size: clamp(3rem, 10vw, 6rem); font-weight: 900; letter-spacing: -4px; margin-bottom: 20px; }
+        h2 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gray); margin-bottom: 40px; }
+        
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag { border: 1px solid #333; padding: 8px 20px; border-radius: 50px; font-size: 0.9rem; transition: 0.3s; }
+        .skill-tag:hover { background: #fff; color: #00; }
+
+        .project-card { border-bottom: 1px solid #222; padding: 30px 0; transition: 0.4s; cursor: pointer; }
+        .project-card:hover { border-bottom-color: #fff; padding-left: 20px; }
+        .project-card h3 { font-size: 2rem; }
+
+        .contact-link { font-size: 1.5rem; color: #fff; text-decoration: none; border-bottom: 2px solid #fff; margin-right: 20px; }
+        
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 4rem; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">ISMAIL.</div>
+        <div class="status" style="color: var(--gray); font-size: 0.8rem;">● AVAILABLE FOR WORK</div>
+    </header>
+
+    <section id="hero" style="animation-delay: 0.2s;">
+        <h1>DESIGNER<br>& DEVELOPER.</h1>
+        <p style="font-size: 1.5rem; color: var(--gray); max-width: 600px;">
+            Crafting high-end 3D visual assets and automated digital solutions with 3+ years of experience.
+        </p>
+    </section>
+
+    <section id="experience" style="animation-delay: 0.4s;">
+        <h2>Experience</h2>
+        <div class="grid">
+            <div>
+                <p><strong>Freelance Designer & Dev</strong></p>
+                <p style="color: var(--gray);">2023 - Present</p>
+            </div>
+            <div>
+                <p>Worked with 5+ businesses to deliver premium 3D renders, brand identities, and custom web automation workflows.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="animation-delay: 0.6s;">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">3D Modeling (Blender)</div>
+            <div class="skill-tag">UI/UX Design</div>
+            <div class="skill-tag">Web Dev (React/JS)</div>
+            <div class="skill-tag">AI Prompting</div>
+            <div class="skill-tag">Automation (n8n)</div>
+            <div class="skill-tag">Music Production</div>
+        </div>
+    </section>
+
+    <section id="work" style="animation-delay: 0.8s;">
+        <h2>Selected Projects</h2>
+        <div class="project-card">
+            <h3>Perfume 3D Visualization</h3>
+            <p style="color: var(--gray);">High-fidelity renders for luxury brands like Erba Pura.</p>
+        </div>
+        <div class="project-card">
+            <h3>Web Automation Tools</h3>
+            <p style="color: var(--gray);">Integrating AI & n8n for streamlined business workflows.</p>
+        </div>
+    </section>
+
+    <section id="contact" style="animation-delay: 1s;">
+        <h2>Contact</h2>
+        <a href="mailto:your-email@gmail.com" class="contact-link">Email</a>
+        <a href="tel:+212600000000" class="contact-link">WhatsApp</a>
+    </section>
+
+    <footer style="padding: 50px 0; color: #333; font-size: 0.8rem;">
+        © 2026 ISMAIL. BUILT WITH CODE.
+    </footer>
+</div>
+
+<script>
+    // Reveal sections on scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('section').forEach(section => {
+        observer.observe(section);
+    });
+</script>
+
+</body>
+</html>
